@@ -1,6 +1,8 @@
-# Developer Associate (DVA-C02)
+# Developer Associate — acervo DVA-C02
 
 [Voltar à trilha AWS](../README.md)
+
+> **Atualização da certificação (dezembro de 2026):** a AWS encerrou o DVA-C02 em 30/11/2026 e adotou o DVA-C03 em 01/12/2026. As 11 práticas DVA-C02 permanecem disponíveis para revisão de fundamentos, mas não cobrem integralmente o exame atual. Para se preparar, consulte o [guia oficial DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/) e o [comparativo entre as versões](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/dva-03-comparison.html).
 
 | Prática | Tema | Certificação |
 |---|---|---|
