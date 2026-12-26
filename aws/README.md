@@ -2,9 +2,11 @@
 
 [Início](../README.md) · [.NET/C#](../dotnet/README.md)
 
-22 práticas originais em inglês, preservando o vocabulário das provas. São questões didáticas, não questões oficiais ou vazadas de exames. Os códigos (DVA-C02 e SAA-C03) identificam as trilhas estudadas; sempre confira os guias oficiais atuais.
+22 práticas originais em inglês, preservando o vocabulário das provas. São questões didáticas, não questões oficiais ou vazadas de exames. Os códigos identificam a versão da certificação utilizada nas práticas; sempre confira os guias oficiais atuais.
 
-- [Developer Associate (DVA-C02)](dva-c02/README.md) — 11 práticas.
+> **Atualização da certificação (dezembro de 2026):** a AWS encerrou o DVA-C02 em 30/11/2026 e adotou o DVA-C03 em 01/12/2026. As 11 práticas DVA-C02 permanecem disponíveis para revisão de fundamentos, mas não cobrem integralmente o exame atual. Para se preparar, consulte o [guia oficial DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/) e o [comparativo entre as versões](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/dva-03-comparison.html).
+
+- [Developer Associate (DVA-C02, acervo)](dva-c02/README.md) — 11 práticas de fundamentos.
 - [Solutions Architect Associate (SAA-C03)](saa-c03/README.md) — 11 práticas.
 
 ## Ordem cronológica
@@ -37,6 +39,7 @@
 ## Referências oficiais
 
 - [AWS Certification](https://aws.amazon.com/certification/)
+- [AWS Developer Associate — guia atual DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/)
 - [AWS Developer Associate](https://aws.amazon.com/certification/certified-developer-associate/)
 - [AWS Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 - [AWS Documentation](https://docs.aws.amazon.com/)
