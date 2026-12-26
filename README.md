@@ -5,7 +5,7 @@
 **Engenharia de software além da implementação.**  
 Arquitetura, sistemas distribuídos, confiabilidade, segurança e excelência técnica com .NET/C# e AWS.
 
-[Trilha .NET/C#](dotnet/README.md) · [AWS Developer Associate](aws/dva-c02/README.md) · [AWS Solutions Architect Associate](aws/saa-c03/README.md)
+[Trilha .NET/C#](dotnet/README.md) · [AWS Developer Associate — acervo DVA-C02](aws/dva-c02/README.md) · [AWS Solutions Architect Associate](aws/saa-c03/README.md)
 
 </div>
 
@@ -24,7 +24,7 @@ A proposta vai além da sintaxe de uma linguagem ou da memorização de serviço
 | Trilha | O que você vai desenvolver | Sessões | Acesso |
 | :--- | :--- | :---: | :--- |
 | **.NET/C# — Pleno a Sênior** | Engenharia backend, arquitetura, performance, segurança e confiabilidade | 27 | [Explorar trilha](dotnet/README.md) |
-| **AWS Developer — Associate (DVA-C02)** | Desenvolvimento, implantação e integração de aplicações na AWS | 11 | [Explorar práticas](aws/dva-c02/README.md) |
+| **AWS Developer — Associate (DVA-C02, acervo)** | Desenvolvimento, implantação e integração de aplicações na AWS | 11 | [Explorar práticas](aws/dva-c02/README.md) |
 | **AWS Solutions Architect — Associate (SAA-C03)** | Arquiteturas resilientes, seguras, escaláveis e eficientes | 11 | [Explorar práticas](aws/saa-c03/README.md) |
 
 **Total: 49 sessões publicadas.** Este é um projeto em evolução, com novas lições incorporadas à medida que os estudos avançam.
@@ -53,6 +53,8 @@ Ao aplicar os conteúdos em projetos de estudo, você deverá ser capaz de:
 - Definir estratégias de testes capazes de verificar comportamentos, e não apenas cobertura de código.
 
 ## AWS — mapa de certificações
+
+> **Atualização da certificação (dezembro de 2026):** a AWS encerrou o DVA-C02 em 30/11/2026 e adotou o DVA-C03 em 01/12/2026. As 11 práticas DVA-C02 permanecem disponíveis para revisão de fundamentos, mas não cobrem integralmente o exame atual. Para se preparar, consulte o [guia oficial DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/) e o [comparativo entre as versões](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/dva-03-comparison.html).
 
 As práticas são organizadas por certificação e por tema. Os cenários exigem análise de alternativas, identificação de restrições e justificativa da decisão técnica.
 
@@ -105,6 +107,7 @@ Para as práticas AWS, tente responder às questões sem consultar a solução. 
 - [Entity Framework Core](https://learn.microsoft.com/ef/core/)
 - [OpenTelemetry — .NET](https://opentelemetry.io/docs/languages/dotnet/)
 - [AWS Documentation](https://docs.aws.amazon.com/)
+- [AWS Certified Developer — Associate — guia atual DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/)
 - [AWS Certified Developer — Associate](https://aws.amazon.com/certification/certified-developer-associate/)
 - [AWS Certified Solutions Architect — Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 
