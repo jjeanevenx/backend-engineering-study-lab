@@ -23,11 +23,11 @@ A proposta vai além da sintaxe de uma linguagem ou da memorização de serviço
 
 | Trilha | O que você vai desenvolver | Sessões | Acesso |
 | :--- | :--- | :---: | :--- |
-| **.NET/C# — Pleno a Sênior** | Engenharia backend, arquitetura, performance, segurança e confiabilidade | 27 | [Explorar trilha](dotnet/README.md) |
+| **.NET/C# — Pleno a Sênior** | Engenharia backend, arquitetura, performance, segurança e confiabilidade | 28 | [Explorar trilha](dotnet/README.md) |
 | **AWS Developer — Associate (DVA-C02, acervo)** | Desenvolvimento, implantação e integração de aplicações na AWS | 11 | [Explorar práticas](aws/dva-c02/README.md) |
 | **AWS Solutions Architect — Associate (SAA-C03)** | Arquiteturas resilientes, seguras, escaláveis e eficientes | 11 | [Explorar práticas](aws/saa-c03/README.md) |
 
-**Total: 49 sessões publicadas.** Este é um projeto em evolução, com novas lições incorporadas à medida que os estudos avançam.
+**Total: 50 sessões publicadas.** Este é um projeto em evolução, com novas lições incorporadas à medida que os estudos avançam.
 
 ## .NET/C# — mapa de competências
 

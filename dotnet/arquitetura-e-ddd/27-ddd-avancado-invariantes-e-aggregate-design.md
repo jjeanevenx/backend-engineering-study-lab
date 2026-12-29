@@ -1,6 +1,6 @@
 # Treino .NET/C# — Sessão 27: DDD avançado, invariantes e Aggregate Design
 
-[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../dados-e-consistencia/26-consistencia-distribuida-outbox-inbox-e-saga.md)
+[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../dados-e-consistencia/26-consistencia-distribuida-outbox-inbox-e-saga.md) · [Próxima](../dados-e-consistencia/28-ef-core-avancado-e-performance-de-acesso-a-dados.md)
 
 > Material de estudo; exemplos fictícios e trechos didáticos. Consulte documentação oficial para versões e limites atuais. Simuladores interativos foram adaptados ao formato estático do GitHub.
 
@@ -903,4 +903,4 @@ Vamos conectar a modelagem de domínio estudada hoje com os custos reais de pers
 
 ---
 
-[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../dados-e-consistencia/26-consistencia-distribuida-outbox-inbox-e-saga.md)
+[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../dados-e-consistencia/26-consistencia-distribuida-outbox-inbox-e-saga.md) · [Próxima](../dados-e-consistencia/28-ef-core-avancado-e-performance-de-acesso-a-dados.md)
