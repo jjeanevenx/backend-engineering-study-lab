@@ -2,7 +2,7 @@
 
 [Voltar ao início](../README.md) · [AWS](../aws/README.md)
 
-28 sessões com explicações, decisões arquiteturais, trechos de código e desafios. Comece pelo assunto que precisa estudar ou siga a ordem cronológica.
+29 sessões com explicações, decisões arquiteturais, trechos de código e desafios. Comece pelo assunto que precisa estudar ou siga a ordem cronológica.
 
 ## Por assunto
 
@@ -49,6 +49,7 @@
 | 17 | [Observabilidade avançada com OpenTelemetry](resiliencia-e-operacao/17-observabilidade-avancada-com-opentelemetry.md) |
 | 18 | [SRE, SLOs, Error Budgets e confiabilidade em sistemas distribuídos](resiliencia-e-operacao/18-sre-slos-error-budgets-e-confiabilidade-em-sistemas-distribuidos.md) |
 | 25 | [Resiliência avançada e prevenção de falhas em cascata](resiliencia-e-operacao/25-resiliencia-avancada-e-prevencao-de-falhas-em-cascata.md) |
+| 29 | [Diagnóstico avançado de incidentes em produção](resiliencia-e-operacao/29-diagnostico-avancado-de-incidentes-em-producao.md) |
 
 ### Testes e qualidade
 
@@ -96,6 +97,7 @@
 | 26 | [Consistência distribuída, Outbox, Inbox e Saga](dados-e-consistencia/26-consistencia-distribuida-outbox-inbox-e-saga.md) |
 | 27 | [DDD avançado, invariantes e Aggregate Design](arquitetura-e-ddd/27-ddd-avancado-invariantes-e-aggregate-design.md) |
 | 28 | [EF Core avançado e performance de acesso a dados](dados-e-consistencia/28-ef-core-avancado-e-performance-de-acesso-a-dados.md) |
+| 29 | [Diagnóstico avançado de incidentes em produção](resiliencia-e-operacao/29-diagnostico-avancado-de-incidentes-em-producao.md) |
 
 ## Referências oficiais
 

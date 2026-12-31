@@ -1,6 +1,6 @@
 # Treino .NET/C# — Sessão 28: EF Core avançado e performance de acesso a dados
 
-[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../arquitetura-e-ddd/27-ddd-avancado-invariantes-e-aggregate-design.md)
+[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../arquitetura-e-ddd/27-ddd-avancado-invariantes-e-aggregate-design.md) · [Próxima](../resiliencia-e-operacao/29-diagnostico-avancado-de-incidentes-em-producao.md)
 
 > Material de estudo; exemplos fictícios e trechos didáticos não executados. Simuladores interativos foram adaptados para exercícios estáticos com exemplos ilustrativos; widgets sem conteúdo exportado foram assinalados.
 
@@ -1198,4 +1198,4 @@ Vamos aprofundar:
 
 ---
 
-[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../arquitetura-e-ddd/27-ddd-avancado-invariantes-e-aggregate-design.md)
+[Índice geral](../../README.md) · [.NET/C#](../README.md) · [Anterior](../arquitetura-e-ddd/27-ddd-avancado-invariantes-e-aggregate-design.md) · [Próxima](../resiliencia-e-operacao/29-diagnostico-avancado-de-incidentes-em-producao.md)

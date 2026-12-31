@@ -11,3 +11,4 @@
 | 17 | [Observabilidade avançada com OpenTelemetry](17-observabilidade-avancada-com-opentelemetry.md) |
 | 18 | [SRE, SLOs, Error Budgets e confiabilidade em sistemas distribuídos](18-sre-slos-error-budgets-e-confiabilidade-em-sistemas-distribuidos.md) |
 | 25 | [Resiliência avançada e prevenção de falhas em cascata](25-resiliencia-avancada-e-prevencao-de-falhas-em-cascata.md) |
+| 29 | [Diagnóstico avançado de incidentes em produção](29-diagnostico-avancado-de-incidentes-em-producao.md) |
