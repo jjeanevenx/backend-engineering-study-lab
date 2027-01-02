@@ -2,10 +2,11 @@
 
 [Início](../README.md) · [.NET/C#](../dotnet/README.md)
 
-22 práticas originais em inglês, preservando o vocabulário das provas. São questões didáticas, não questões oficiais ou vazadas de exames. Os códigos identificam a versão da certificação utilizada nas práticas; sempre confira os guias oficiais atuais.
+23 práticas originais em inglês, preservando o vocabulário das provas. São questões didáticas, não questões oficiais ou vazadas de exames. Os códigos identificam a versão da certificação utilizada nas práticas; sempre confira os guias oficiais atuais.
 
 > **Atualização da certificação (dezembro de 2026):** a AWS encerrou o DVA-C02 em 30/11/2026 e adotou o DVA-C03 em 01/12/2026. As 11 práticas DVA-C02 permanecem disponíveis para revisão de fundamentos, mas não cobrem integralmente o exame atual. Para se preparar, consulte o [guia oficial DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/) e o [comparativo entre as versões](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/dva-03-comparison.html).
 
+- [Developer Associate (DVA-C03, atual)](dva-c03/README.md) — 1 prática.
 - [Developer Associate (DVA-C02, acervo)](dva-c02/README.md) — 11 práticas de fundamentos.
 - [Solutions Architect Associate (SAA-C03)](saa-c03/README.md) — 11 práticas.
 
@@ -35,6 +36,7 @@
 | 20 | [Cross-account EventBridge](saa-c03/20-cross-account-eventbridge.md) | SAA-C03 |
 | 21 | [Step Functions Standard vs Express](dva-c02/21-step-functions-standard-vs-express.md) | DVA-C02 |
 | 22 | [Step Functions vs SQS vs EventBridge](saa-c03/22-step-functions-vs-sqs-vs-eventbridge.md) | SAA-C03 |
+| 23 | [DynamoDB optimistic locking and transactional idempotency](dva-c03/23-dynamodb-optimistic-locking-and-transactional-idempotency.md) | DVA-C03 |
 
 ## Referências oficiais
 

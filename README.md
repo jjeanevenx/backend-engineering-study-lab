@@ -5,7 +5,7 @@
 **Engenharia de software além da implementação.**  
 Arquitetura, sistemas distribuídos, confiabilidade, segurança e excelência técnica com .NET/C# e AWS.
 
-[Trilha .NET/C#](dotnet/README.md) · [AWS Developer Associate — acervo DVA-C02](aws/dva-c02/README.md) · [AWS Solutions Architect Associate](aws/saa-c03/README.md)
+[Trilha .NET/C#](dotnet/README.md) · [AWS Developer Associate — DVA-C03](aws/dva-c03/README.md) · [AWS Developer Associate — acervo DVA-C02](aws/dva-c02/README.md) · [AWS Solutions Architect Associate](aws/saa-c03/README.md)
 
 </div>
 
@@ -24,10 +24,11 @@ A proposta vai além da sintaxe de uma linguagem ou da memorização de serviço
 | Trilha | O que você vai desenvolver | Sessões | Acesso |
 | :--- | :--- | :---: | :--- |
 | **.NET/C# — Pleno a Sênior** | Engenharia backend, arquitetura, performance, segurança e confiabilidade | 29 | [Explorar trilha](dotnet/README.md) |
+| **AWS Developer — Associate (DVA-C03)** | Desenvolvimento, integração e segurança de aplicações na AWS, conforme o exame atual | 1 | [Explorar práticas](aws/dva-c03/README.md) |
 | **AWS Developer — Associate (DVA-C02, acervo)** | Desenvolvimento, implantação e integração de aplicações na AWS | 11 | [Explorar práticas](aws/dva-c02/README.md) |
 | **AWS Solutions Architect — Associate (SAA-C03)** | Arquiteturas resilientes, seguras, escaláveis e eficientes | 11 | [Explorar práticas](aws/saa-c03/README.md) |
 
-**Total: 51 sessões publicadas.** Este é um projeto em evolução, com novas lições incorporadas à medida que os estudos avançam.
+**Total: 52 sessões publicadas.** Este é um projeto em evolução, com novas lições incorporadas à medida que os estudos avançam.
 
 ## .NET/C# — mapa de competências
 
@@ -85,6 +86,7 @@ backend-engineering-study-lab/
 └── aws/
     ├── README.md
     ├── dva-c02/
+    ├── dva-c03/
     └── saa-c03/
 ```
 

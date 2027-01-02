@@ -1,6 +1,6 @@
 # Solutions Architect Associate (SAA-C03)
 
-[Voltar à trilha AWS](../README.md)
+[Voltar à trilha AWS](../README.md) · [Developer Associate DVA-C03](../dva-c03/README.md)
 
 | Prática | Tema | Certificação |
 |---|---|---|

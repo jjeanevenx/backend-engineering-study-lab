@@ -1,6 +1,6 @@
 # AWS Practice #22 — Solutions Architect Associate
 
-[Índice geral](../../README.md) · [AWS](../README.md) · [Anterior](../dva-c02/21-step-functions-standard-vs-express.md)
+[Índice geral](../../README.md) · [AWS](../README.md) · [Anterior](../dva-c02/21-step-functions-standard-vs-express.md) · [Próxima](../dva-c03/23-dynamodb-optimistic-locking-and-transactional-idempotency.md)
 
 > Material de estudo; exemplos fictícios e trechos didáticos. Consulte documentação oficial para versões e limites atuais. Simuladores interativos foram adaptados ao formato estático do GitHub.
 
@@ -106,4 +106,4 @@ Official references: [AWS Step Functions](https://docs.aws.amazon.com/step-funct
 
 ---
 
-[Índice geral](../../README.md) · [AWS](../README.md) · [Anterior](../dva-c02/21-step-functions-standard-vs-express.md)
+[Índice geral](../../README.md) · [AWS](../README.md) · [Anterior](../dva-c02/21-step-functions-standard-vs-express.md) · [Próxima](../dva-c03/23-dynamodb-optimistic-locking-and-transactional-idempotency.md)
